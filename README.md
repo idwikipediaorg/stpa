@@ -1,4 +1,4 @@
-# STPA
+# STPA - Sistem Tiket Permohonan Administratif
 
 Sistem Tiket Permohonan Administratif untuk antrean kerja wiki. Aplikasi PHP dengan MariaDB, tampilan berbahasa Indonesia, dan login Wikimedia OAuth 1.0a.
 
